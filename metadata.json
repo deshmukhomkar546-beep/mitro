@@ -1,0 +1,6 @@
+{
+  "name": "mitro",
+  "description": "mitro — Contemporary Indian essentials for Men, Women, Kids, and Accessories. Handcrafted linen, organic cotton, and timeless tailoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
